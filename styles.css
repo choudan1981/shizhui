@@ -1,0 +1,65 @@
+/* Shizhui / 拾缀 legal pages */
+:root {
+  --bg: #f4efe4;
+  --paper: #fffaf1;
+  --ink: #2a241c;
+  --muted: #5c5348;
+  --line: #d7ccb8;
+  --accent: #3d6b4f;
+  --accent-2: #2f5a40;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1c1a16;
+    --paper: #26221c;
+    --ink: #f3ece0;
+    --muted: #c1b6a4;
+    --line: #3f3a32;
+    --accent: #8fbf9a;
+    --accent-2: #b7d7be;
+  }
+}
+* { box-sizing: border-box; }
+html { color-scheme: light dark; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Songti SC", "Noto Serif SC", "Source Han Serif SC", Georgia, serif;
+  line-height: 1.65;
+}
+header, main, footer { max-width: 42rem; margin-left: auto; margin-right: auto; }
+header {
+  padding: 1.5rem 1.25rem 0.75rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+header .brand {
+  font-weight: 650;
+  letter-spacing: 0.02em;
+  color: var(--ink);
+  text-decoration: none;
+}
+header nav { display: flex; gap: 1rem; flex-wrap: wrap; }
+header nav a, .lang-switch a, main a, footer a { color: var(--accent); }
+header nav a[aria-current="page"] { color: var(--ink); text-decoration: none; font-weight: 650; }
+.lang-switch { font-size: 0.92rem; color: var(--muted); }
+main {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 1.5rem 1.4rem 2rem;
+  margin: 0 1rem 2rem;
+}
+h1 { font-size: 1.85rem; line-height: 1.25; margin: 0 0 0.4rem; }
+h2 { font-size: 1.2rem; margin: 1.6rem 0 0.5rem; }
+p, li { color: var(--ink); }
+.meta, footer { color: var(--muted); font-size: 0.95rem; }
+ul { padding-left: 1.2rem; }
+hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
+.links { list-style: none; padding: 0; }
+.links li { margin: 0.6rem 0; }
+footer { padding: 0 1.25rem 2.5rem; }
